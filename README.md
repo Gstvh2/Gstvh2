@@ -8,6 +8,12 @@ Comecei testando sites e aplicativos. Depois passei pelo suporte e pela infraest
 
 Uma das partes que mais curto é entender o que a equipe precisa descobrir antes de montar um painel. Às vezes, a pergunta que parece simples, como “o movimento aumentou?”, muda bastante quando a gente olha por dia da semana ou por turno.
 
+## [Meu portfólio](https://github.com/Gstvh2/portfolio)
+
+- [Espera por turno](https://github.com/Gstvh2/portfolio) · Usei Python e Power BI para comparar a média e o percentil 90 em 5.964 atendimentos simulados.
+- [Fila de suporte](https://github.com/Gstvh2/portfolio/blob/main/chamados.py) · Um sistema em Python e SQLite para abrir, priorizar e acompanhar chamados de TI.
+- [Projetos web](https://github.com/Gstvh2/portfolio) · Como funciona o comparador de cartas TCG e como organizei as especialidades de um site veterinário.
+
 ## Ferramentas que conheço
 
 - **Dados e sistemas** · Power BI e Tasy
