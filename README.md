@@ -10,6 +10,7 @@ Uma das partes que mais curto é entender o que a equipe precisa descobrir antes
 
 ## [Meu portfólio](https://github.com/Gstvh2/portfolio)
 
+- [Nexo · Central de TI](https://github.com/Gstvh2/nexo-helpdesk) · Evolução da fila de suporte para uma aplicação web com React, FastAPI, perfis de acesso e acompanhamento de SLA.
 - [Espera por turno](https://github.com/Gstvh2/portfolio) · Usei Python e Power BI para comparar a média e o percentil 90 em 5.964 atendimentos simulados.
 - [Fila de suporte](https://github.com/Gstvh2/portfolio/blob/main/chamados.py) · Um sistema em Python e SQLite para abrir, priorizar e acompanhar chamados de TI.
 - [Projetos web](https://github.com/Gstvh2/portfolio) · Como funciona o comparador de cartas TCG e como organizei as especialidades de um site veterinário.
