@@ -15,6 +15,11 @@ Uma das partes que mais curto é entender o que a equipe precisa descobrir antes
 - [Fila de suporte](https://github.com/Gstvh2/portfolio/blob/main/chamados.py) · Um sistema em Python e SQLite para abrir, priorizar e acompanhar chamados de TI.
 - [Projetos web](https://github.com/Gstvh2/portfolio) · Como funciona o comparador de cartas TCG e como organizei as especialidades de um site veterinário.
 
+## Projetos em equipe
+
+- **Jogo em GameMaker** · Na segunda fase, ajustei o áudio, as dicas que aparecem durante a partida e a velocidade do pato.
+- **IA generativa na FACAPE** · Participei da revisão das tabelas e da documentação de uma das entregas do grupo.
+
 ## Ferramentas que conheço
 
 - **Dados e sistemas** · Power BI e Tasy
